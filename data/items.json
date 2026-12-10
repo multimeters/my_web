@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T00:17:59.330Z",
+  "generatedAt": "2026-12-10T03:08:41.547Z",
   "count": 88,
   "items": [
     {
@@ -40,6 +40,375 @@
       ]
     },
     {
+      "id": "http://arxiv.org/abs/2612.14810v1",
+      "title": "Tube Certified Motion Planning with Bounded Disturbances via Graphs of Convex Sets",
+      "url": "https://arxiv.org/abs/2612.14810v1",
+      "publishedAt": "2026-12-09T11:30:18Z",
+      "summary": "We study the robust motion planning problem under bounded disturbances with limits on states and actuator inputs. We formulate planning as a shortest-path problem over a graph of convex sets to combine efficient route search with robust trajectory optimization. We bound tracking errors using a time-varying polyhedral error tube.",
+      "source": "arXiv",
+      "type": "paper",
+      "tags": [
+        "Planning"
+      ]
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.14808v1",
+      "title": "Leviosa: Familiar Symbols as an Embodiment-Agnostic Language for Robot Tasking in XR",
+      "url": "https://arxiv.org/abs/2612.14808v1",
+      "publishedAt": "2026-12-09T11:30:06Z",
+      "summary": "People already have a compact way to say what should happen to things. On a floor plan they circle items, draw arrows to where things belong, cross out what should go, and put a question mark beside what needs checking.",
+      "source": "arXiv",
+      "type": "paper",
+      "tags": [
+        "Robotics"
+      ]
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.14764v1",
+      "title": "Expert-Inversion Priors: Where Frozen Flow-Matching Policies Should Begin",
+      "url": "https://arxiv.org/abs/2612.14764v1",
+      "publishedAt": "2026-12-09T10:53:37Z",
+      "summary": "Flow-matching robot policies have demonstrated strong performance, yet typically sample from random Gaussian noise without explicitly guiding starting-point sampling using expert demonstrations. We investigate action inversion as an interface for such guidance.",
+      "source": "arXiv",
+      "type": "paper",
+      "tags": [
+        "Robotics"
+      ]
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.14752v1",
+      "title": "Topology-Aware Hidden-Branch Beliefs and Counterfactual Active Perception for Risk-Constrained UAV Navigation in Dense Forests",
+      "url": "https://arxiv.org/abs/2612.14752v1",
+      "publishedAt": "2026-12-09T10:40:14Z",
+      "summary": "Flying a UAV autonomously under a forest canopy is hard: GNSS is unreliable, branches are thin and often hidden behind others, and localization error builds up over time. We present THICKET, a belief-space framework that reasons about hidden vegetation in terms of what matters for the next decision, instead of trying to reconstruct every obstacle exactly.",
+      "source": "arXiv",
+      "type": "paper",
+      "tags": [
+        "Vision"
+      ]
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.14738v1",
+      "title": "A Tight Tube MPC Framework via Robust Control Contraction Metrics Without Online Geodesics",
+      "url": "https://arxiv.org/abs/2612.14738v1",
+      "publishedAt": "2026-12-09T10:31:30Z",
+      "summary": "Tube model predictive control (MPC) based on robust control contraction metrics (RCCMs) offers a convex synthesis of the ancillary feedback and the tube, which is attractive for nonlinear systems. For state-dependent metrics, however, the feedback requires a minimizing geodesic between the nominal and the true state at every time instant, whose computation is a nonconvex optimization problem.",
+      "source": "arXiv",
+      "type": "paper",
+      "tags": [
+        "Planning"
+      ]
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.14725v1",
+      "title": "See Together, Understand Better, Drive Smarter: A Vision-Language Reasoning and Planning Benchmark for Cooperative Autonomous Driving",
+      "url": "https://arxiv.org/abs/2612.14725v1",
+      "publishedAt": "2026-12-09T10:19:49Z",
+      "summary": "Multimodal Large Language Models (MLLMs) have opened a new frontier for individual-vehicle intelligence, yet their potential in vehicle-infrastructure cooperation remains conspicuously untapped. At the core of this gap lies the absence of a rigorous benchmark tailored for the coupled demand of cross-view understanding and trajectory generation.",
+      "source": "arXiv",
+      "type": "paper",
+      "tags": [
+        "Autonomous Driving",
+        "LLM",
+        "Vision",
+        "Planning"
+      ]
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.14717v1",
+      "title": "FlashVLA: Wiener-Gated Asynchronous Event-VLA for High-Speed, Extreme Low-Light, and 3D Dynamic Manipulation",
+      "url": "https://arxiv.org/abs/2612.14717v1",
+      "publishedAt": "2026-12-09T10:16:18Z",
+      "summary": "Vision-Language-Action (VLA) models built on 10-30 Hz RGB cameras suffer severe motion blur, sensing-and-inference lag, and low-light signal-to-noise ratio (SNR) collapse during dynamic robotic manipulation. Conversely, synchronous event-frame VLA adapters lack physical reliability gating, causing dark-scene RGB noise contamination and global flicker flooding under illumination shocks.",
+      "source": "arXiv",
+      "type": "paper",
+      "tags": [
+        "Vision"
+      ]
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.14706v1",
+      "title": "Data-Driven Predictive Control for Autonomous Driving",
+      "url": "https://arxiv.org/abs/2612.14706v1",
+      "publishedAt": "2026-12-09T10:06:55Z",
+      "summary": "Data-driven predictive control (DPC) optimises a system's behaviour directly from measured input--output trajectories without relying on an explicit state-space model. This property is attractive for autonomous driving, where accurate models can be difficult to obtain across operating conditions.",
+      "source": "arXiv",
+      "type": "paper",
+      "tags": [
+        "Autonomous Driving"
+      ]
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.14682v1",
+      "title": "Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners",
+      "url": "https://arxiv.org/abs/2612.14682v1",
+      "publishedAt": "2026-12-09T09:55:32Z",
+      "summary": "Vision-language-action (VLA) policies must keep learning after deployment, yet continual fine-tuning erases skills in ways that training signals do not reveal: the loss falls while the robot reaches for the wrong object. Coding agents that rewrite training loops promise to automate continual learning, but what should such an agent look at to decide what a robot must not forget?",
+      "source": "arXiv",
+      "type": "paper",
+      "tags": [
+        "Robotics",
+        "Embodied AI",
+        "Vision"
+      ]
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.14654v1",
+      "title": "Conceptual Design and Mathematical Modelling of a Novel 2-DOF Electromagnetic Actuator with Linear I/O Relationship",
+      "url": "https://arxiv.org/abs/2612.14654v1",
+      "publishedAt": "2026-12-09T09:42:06Z",
+      "summary": "Electromagnetic actuators offer significant advantages for applications in high-precision engineering and fast-response robotic modules due to their frictionless operation, simple control by linear I/O relationship, compact components, and stability across different temperatures.",
+      "source": "arXiv",
+      "type": "paper",
+      "tags": []
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.14646v1",
+      "title": "RoboEscape: A Physical Escape-Room Benchmark for Diagnosing Dual-System VLAs",
+      "url": "https://arxiv.org/abs/2612.14646v1",
+      "publishedAt": "2026-12-09T09:34:18Z",
+      "summary": "A dual-system robot can fail because its planner chose the wrong subgoal or because its policy could not execute the right one, and end-to-end success does not tell the two apart. We present RoboEscape, a benchmark of chained escape-room puzzles in Isaac Sim in which a mobile manipulator must discover clues and prerequisites and then physically act on them.",
+      "source": "arXiv",
+      "type": "paper",
+      "tags": [
+        "Robotics"
+      ]
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.14641v1",
+      "title": "GromBorg: Navigation Performance of Terrestrial Cyborg Cockroach in Real-World Terrains",
+      "url": "https://arxiv.org/abs/2612.14641v1",
+      "publishedAt": "2026-12-09T09:31:18Z",
+      "summary": "Multi-terrain locomotion remains a major challenge for miniature mobile robots due to strict constraints in size, power, sensing, and onboard computation. As a potential solution, cyborg systems provide a promising alternative by leveraging the intrinsic biomechanics and selfadaptability of living organisms.",
+      "source": "arXiv",
+      "type": "paper",
+      "tags": []
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.14623v1",
+      "title": "DexCoRe: Hand-Only Dexterous Retargeting from Offline Hand--Object Interactions",
+      "url": "https://arxiv.org/abs/2612.14623v1",
+      "publishedAt": "2026-12-09T09:17:47Z",
+      "summary": "Dexterous-hand teleoperation must bridge morphological differences between human and robot hands, which generally lack a canonical correspondence. Hand-only retargeters are practical to deploy but do not reliably preserve interaction geometry, whereas object-aware methods anchor contacts at the cost of runtime object perception.",
+      "source": "arXiv",
+      "type": "paper",
+      "tags": [
+        "Robotics",
+        "Vision"
+      ]
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.14616v1",
+      "title": "Unified Grasp Planning: Feasibility-Aware Refinement for Dexterous Grasping",
+      "url": "https://arxiv.org/abs/2612.14616v1",
+      "publishedAt": "2026-12-09T09:11:33Z",
+      "summary": "A dexterous grasp generated around an isolated object may be unreachable or collision-prone when executed by a mounted manipulator. Unified Grasp Planning (UGP) builds on DexGraspNet's hand-object energies to refine final hand and manipulator configurations under robot and scene constraints. We separately evaluate five-gate acceptance, simulated lifting, and conditional hardware transfer.",
+      "source": "arXiv",
+      "type": "paper",
+      "tags": [
+        "Robotics",
+        "Planning"
+      ]
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.14607v1",
+      "title": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
+      "url": "https://arxiv.org/abs/2612.14607v1",
+      "publishedAt": "2026-12-09T09:07:23Z",
+      "summary": "Training generalist embodied agents requires massive closed-loop interaction across manipulation, legged locomotion, indoor navigation, and 3D flight in one physical world. Yet existing simulators lock physics to heavy graphics pipelines, creating a visual concurrency wall: opening photorealistic cameras collapses single-GPU concurrency to ~1,000 worlds and stalls online training on headless compute clusters.",
+      "source": "arXiv",
+      "type": "paper",
+      "tags": [
+        "Embodied AI"
+      ]
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.14599v1",
+      "title": "GeoAct: Explicit Geometric Action Decoding for Vision-Language-Action Models",
+      "url": "https://arxiv.org/abs/2612.14599v1",
+      "publishedAt": "2026-12-09T08:57:29Z",
+      "summary": "Vision-language-action (VLA) models provide an important foundation for generalist robot manipulation. Existing methods typically predict control commands conditioned on visual and language features. Although visual features retain information about changes in target position, the action expert must implicitly learn to translate this information into robot motion.",
+      "source": "arXiv",
+      "type": "paper",
+      "tags": [
+        "Robotics",
+        "Vision"
+      ]
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.14576v1",
+      "title": "SRCE: Sensor-Relative Context Encoding for Ultra-Sparse LiDAR Object Detection",
+      "url": "https://arxiv.org/abs/2612.14576v1",
+      "publishedAt": "2026-12-09T08:43:21Z",
+      "summary": "Reliable detection of distant obstacles is essential for autonomous driving, as it enables timely hazard assessment and motion planning. However, limited spatial sampling at long range and partial occlusion can leave road users represented by only a few LiDAR returns, making them difficult to distinguish from surrounding clutter.",
+      "source": "arXiv",
+      "type": "paper",
+      "tags": [
+        "Autonomous Driving",
+        "Planning"
+      ]
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.14572v1",
+      "title": "Wait and Go: Emergent Social Navigation Learned from Unrendered Crowds",
+      "url": "https://arxiv.org/abs/2612.14572v1",
+      "publishedAt": "2026-12-09T08:39:53Z",
+      "summary": "Safe navigation among people is a long-standing challenge for mobile robots, but training reinforcement-learning policies in human-populated environments requires crowd simulation that is either costly to render or too simplistic to transfer.",
+      "source": "arXiv",
+      "type": "paper",
+      "tags": []
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.14562v1",
+      "title": "ESIMoF: Embodied Safety-Informed Motion Filtering for Robot Manipulators",
+      "url": "https://arxiv.org/abs/2612.14562v1",
+      "publishedAt": "2026-12-09T08:33:49Z",
+      "summary": "Candidate trajectories for redundant multi-robot manipulators may satisfy their intended Cartesian tasks while violating kinematic or collision constraints. We present ESIMoF, an offline full-body motion-filtering framework that locally modifies such trajectories before execution.",
+      "source": "arXiv",
+      "type": "paper",
+      "tags": [
+        "Robotics",
+        "Embodied AI"
+      ]
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.14553v1",
+      "title": "Gaze-Aware VLMs for Object Grounding in Human-Robot Interaction",
+      "url": "https://arxiv.org/abs/2612.14553v1",
+      "publishedAt": "2026-12-09T08:24:12Z",
+      "summary": "In embodied human-robot interaction, people often refer to objects with underspecified language and behavioral cues such as gaze, for example saying \"clean that\" while looking at a vase. Vision-language models (VLMs) can read such behavior from images but cannot directly use the precise gaze direction a robot's sensors record. We study how to feed gaze directly into a VLM's input for object grounding, in three stages.",
+      "source": "arXiv",
+      "type": "paper",
+      "tags": [
+        "Robotics",
+        "Embodied AI",
+        "Vision"
+      ]
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.14508v1",
+      "title": "Riemannian Online Learning",
+      "url": "https://arxiv.org/abs/2612.14508v1",
+      "publishedAt": "2026-12-09T07:48:33Z",
+      "summary": "In emerging fields such as machine learning, quantum computing, biomedical imaging, and robotics, data and decisions often exist in curved, non-Euclidean spaces due to physical constraints or underlying symmetries. Riemannian online optimization provides a new framework for handling learning tasks where data arrives sequentially in geometric spaces.",
+      "source": "arXiv",
+      "type": "paper",
+      "tags": [
+        "Robotics"
+      ]
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.14504v1",
+      "title": "InteractVLA: Self-Improving Autonomous Driving through Imagined Interaction",
+      "url": "https://arxiv.org/abs/2612.14504v1",
+      "publishedAt": "2026-12-09T07:46:07Z",
+      "summary": "Vision-Language-Action (VLA) models have shown strong potential for autonomous driving, yet their learning remains largely confined to fixed offline demonstrations. Such offline training provides little supervision from the states and consequences induced by the policy's own decisions, limiting continual self-improvement.",
+      "source": "arXiv",
+      "type": "paper",
+      "tags": [
+        "Autonomous Driving",
+        "Vision"
+      ]
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.14496v1",
+      "title": "PRUDENT-Nav: A Deliberative Harness for Reliable Lifelong Embodied Navigation",
+      "url": "https://arxiv.org/abs/2612.14496v1",
+      "publishedAt": "2026-12-09T07:35:59Z",
+      "summary": "Lifelong embodied navigation requires agents to accomplish successive goals under incomplete scene observations while accumulating and reusing experience across tasks. Although existing navigation systems can retrieve plausible goal candidates from scene memory, such candidates do not necessarily provide appropriate viewpoints for inspection or sufficient evidence for task completion.",
+      "source": "arXiv",
+      "type": "paper",
+      "tags": [
+        "Embodied AI"
+      ]
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.14495v1",
+      "title": "Hybrid Episodic-Recurrent Memory-Augmented Vision-Language-Action Models for Long-Horizon Manipulation",
+      "url": "https://arxiv.org/abs/2612.14495v1",
+      "publishedAt": "2026-12-09T07:34:36Z",
+      "summary": "Vision-Language-Action (VLA) models have emerged as a powerful paradigm for closed-loop robot control, yet their limited memory remains a critical bottleneck for long-horizon embodied manipulation. Existing memory-augmented VLAs typically rely on short temporal windows, recurrent memory, or keyframe-based visual memories.",
+      "source": "arXiv",
+      "type": "paper",
+      "tags": [
+        "Robotics",
+        "Embodied AI",
+        "Vision"
+      ]
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.14488v1",
+      "title": "ViewLA: Recovering Frozen VLA Performance through Active Camera Control",
+      "url": "https://arxiv.org/abs/2612.14488v1",
+      "publishedAt": "2026-12-09T07:23:49Z",
+      "summary": "Vision-language-action (VLA) policies can fail familiar manipulation tasks when camera orientation or focal length changes. We propose ViewLA, a camera control framework that recovers task performance by aligning observations with the training camera geometry while keeping the VLA policy frozen. Assuming known training camera parameters and a fixed camera center, ViewLA uses the robot as a geometric reference.",
+      "source": "arXiv",
+      "type": "paper",
+      "tags": [
+        "Robotics",
+        "Vision"
+      ]
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.14487v1",
+      "title": "Beyond Physiological Feedback: A Closed-Loop Heart-Rate-Adaptive Humanoid Robot Pacer for Exercise Regulation",
+      "url": "https://arxiv.org/abs/2612.14487v1",
+      "publishedAt": "2026-12-09T07:23:37Z",
+      "summary": "Heart-rate (HR) feedback is widely used to regulate running intensity, yet runners may still exceed prescribed intensity during low-intensity training. Conventional wearables present physiological and pacing information but leave runners to interpret it and execute pace changes, creating an experience-dependent feedback-to-action gap.",
+      "source": "arXiv",
+      "type": "paper",
+      "tags": [
+        "Robotics"
+      ]
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.14470v1",
+      "title": "Hierarchical Central Pattern Generators for Zero-Shot Multi-Task Transfer of Evolved Morphologies and Controllers",
+      "url": "https://arxiv.org/abs/2612.14470v1",
+      "publishedAt": "2026-12-09T07:10:32Z",
+      "summary": "The co-design of morphologies and controllers is a computationally costly problem which, in Evolutionary Robotics, usually leads to single-task optimisation, typically forward locomotion, with little possibility of generalisation.",
+      "source": "arXiv",
+      "type": "paper",
+      "tags": [
+        "Robotics"
+      ]
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.14455v1",
+      "title": "EXSM: A Compiled Physical Self-Model Framework for Embodied Foundation Models",
+      "url": "https://arxiv.org/abs/2612.14455v1",
+      "publishedAt": "2026-12-09T06:56:34Z",
+      "summary": "Generalist robot policies (VLAs and world-action models, WAMs) achieve broad semantic generalization yet rely on limited embodiment interfaces, such as per-robot indices, static URDF embeddings, or black-box adapters, that relearn mechanics from scratch, lose observability under stiff control, and conflate body changes with external forces.",
+      "source": "arXiv",
+      "type": "paper",
+      "tags": [
+        "Robotics",
+        "Embodied AI"
+      ]
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.14443v1",
+      "title": "Dynamics-Supervised Continuous Action Learning",
+      "url": "https://arxiv.org/abs/2612.14443v1",
+      "publishedAt": "2026-12-09T06:46:00Z",
+      "summary": "Robot imitation learning typically supervises discrete action samples, whereas physical execution is a continuous dynamical process. This raises a fundamental question: should policies learn continuous action dynamics instead, and at which level should continuity enter action learning?",
+      "source": "arXiv",
+      "type": "paper",
+      "tags": [
+        "Robotics"
+      ]
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.14425v1",
+      "title": "SEAL: A Single-Event Architecture for In-Sensor Visual Localization",
+      "url": "https://arxiv.org/abs/2612.14425v1",
+      "publishedAt": "2026-12-09T06:27:16Z",
+      "summary": "Image sensors have low costs and broad applications, but the large data volume they generate can result in significant energy and latency overheads during data transfer, storage, and processing. This paper explores how shifting from traditional binary encoding to delay-based codes early on can address these inefficiencies, enabling keypoint detection and tracking within digital pixel sensors.",
+      "source": "arXiv",
+      "type": "paper",
+      "tags": []
+    },
+    {
       "id": "https://www.therobotreport.com/?p=590435",
       "title": "Why biomechanical accuracy matters more than photorealism in humanoid training",
       "url": "https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/",
@@ -64,326 +433,14 @@
       ]
     },
     {
-      "id": "http://arxiv.org/abs/2612.13645v1",
-      "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
-      "url": "https://arxiv.org/abs/2612.13645v1",
-      "publishedAt": "2026-12-08T18:28:55Z",
-      "summary": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robotics data constrains conventional interpretability methods. We address both challenges via inference-time steering.",
-      "source": "arXiv",
-      "type": "paper",
-      "tags": [
-        "Robotics",
-        "Vision"
-      ]
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.13621v1",
-      "title": "SimNet++: From Real Captures to Physically Interactive Worlds",
-      "url": "https://arxiv.org/abs/2612.13621v1",
-      "publishedAt": "2026-12-08T18:09:38Z",
-      "summary": "Real scenes capture how people use space through small objects, movable parts, and cluttered arrangements shaped by their interactions. Reconstructing these scenes requires recovering the detailed geometry as well as physical structure reflecting these complex arrangements in these real observations.",
+      "id": "http://arxiv.org/abs/2612.12528v2",
+      "title": "Exploring Visual Representations for World-Action Models",
+      "url": "https://arxiv.org/abs/2612.12528v2",
+      "publishedAt": "2026-12-08T06:01:42Z",
+      "summary": "In this paper, we study which visual representation a world-action model should use as its state, the space in which it predicts how a scene evolves and which actions to take. Specifically, we conduct a controlled study (VR4WAM) that varies only this space and trains more than 100 world-action models of the same architecture from scratch.",
       "source": "arXiv",
       "type": "paper",
       "tags": []
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.13616v1",
-      "title": "A Taxonomy of Remote Support Functions for Passenger Road Vehicle Fleets",
-      "url": "https://arxiv.org/abs/2612.13616v1",
-      "publishedAt": "2026-12-08T18:08:13Z",
-      "summary": "Remote humans in passenger-vehicle fleets perform safety-relevant functions that standards and regulations name and bound inconsistently. This paper derives a taxonomy of remote support functions by asking three questions of each documented situation in which a remote human is engaged: what the remote agent does, upon whom or what the behaviour acts, and by what means it reaches them.",
-      "source": "arXiv",
-      "type": "paper",
-      "tags": []
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.13613v1",
-      "title": "VLA-HIL: Hardware-Aware Closed-Loop Evaluation of VLA Policies on Embedded Platforms",
-      "url": "https://arxiv.org/abs/2612.13613v1",
-      "publishedAt": "2026-12-08T18:04:42Z",
-      "summary": "Vision-Language-Action (VLA) models provide a unified interface for translating visual observations and natural-language instructions into robot manipulation. However, deploying VLA models on resource-constrained embedded platforms introduces computational and timing constraints that can affect closed-loop task performance.",
-      "source": "arXiv",
-      "type": "paper",
-      "tags": [
-        "Robotics",
-        "Vision"
-      ]
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.13611v1",
-      "title": "VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models",
-      "url": "https://arxiv.org/abs/2612.13611v1",
-      "publishedAt": "2026-12-08T18:02:58Z",
-      "summary": "Recent robot foundation models use high-level policies to decompose complex tasks into executable subtasks, reducing the reasoning burden on low-level vision-language-action (VLA) policies. However, most existing robot datasets provide only episode-level instructions, lacking the temporally aligned subtask annotations needed to supervise high-level planning and subtask-conditioned action generation.",
-      "source": "arXiv",
-      "type": "paper",
-      "tags": [
-        "Robotics",
-        "Vision",
-        "Planning"
-      ]
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.13598v1",
-      "title": "A Temporal Geometric-Information Coordination Framework for Smile Authenticity Recognition: Toward Socially Aware Robotics",
-      "url": "https://arxiv.org/abs/2612.13598v1",
-      "publishedAt": "2026-12-08T17:58:01Z",
-      "summary": "Distinguishing genuine from posed smiles is a challenging aspect of facial behavior recognition in socially aware robotics. We propose Temporal Geometric Information Coordination (T-GIC), a compact feature extraction framework that augments conventional facial geometry with signed, symmetric short-lag correlations between eyebrow and cheek trajectories.",
-      "source": "arXiv",
-      "type": "paper",
-      "tags": [
-        "Robotics"
-      ]
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.13580v1",
-      "title": "FlashRUA: Fast and Safe Robot-Use Agents via Action--Stop Decoupling",
-      "url": "https://arxiv.org/abs/2612.13580v1",
-      "publishedAt": "2026-12-08T17:41:43Z",
-      "summary": "Robot-Use Agents (RUAs) enable coding Large Language Models (LLMs) to control robots without end-to-end Vision-Language-Action (VLA) or World-Action Model (WAM) training, yet face a horizon-latency dilemma: generating fresh control code at every short step is prohibitively slow, whereas packing many steps into one script risks blind overruns when execution deviates midway.",
-      "source": "arXiv",
-      "type": "paper",
-      "tags": [
-        "Robotics",
-        "LLM",
-        "Vision"
-      ]
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.13548v1",
-      "title": "Is the Source Code There, and Does It Run? Availability and Reproducibility in Robotics",
-      "url": "https://arxiv.org/abs/2612.13548v1",
-      "publishedAt": "2026-12-08T17:22:57Z",
-      "summary": "Robotics papers increasingly say that their source code is available, but how many actually point to it, what that code needs in order to run, and whether it still runs, have not been measured at the scale of a whole field.",
-      "source": "arXiv",
-      "type": "paper",
-      "tags": [
-        "Robotics"
-      ]
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.13533v1",
-      "title": "AERIS-SLAM: Active-Emitter Robust Infrared Structural SLAM for Extreme Low-Light Scenes",
-      "url": "https://arxiv.org/abs/2612.13533v1",
-      "publishedAt": "2026-12-08T17:13:28Z",
-      "summary": "Active infrared (IR) stereo cameras provide intensity and depth even when lights are absent, making them an alternative for robots in low-light and unlit environments. Their projector, however, also projects a dense dot pattern onto every IR frame.",
-      "source": "arXiv",
-      "type": "paper",
-      "tags": [
-        "Planning"
-      ]
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.13532v1",
-      "title": "Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation",
-      "url": "https://arxiv.org/abs/2612.13532v1",
-      "publishedAt": "2026-12-08T17:13:06Z",
-      "summary": "We introduce TouchAtlas, a large-scale vision-tactile-language-action dataset of 32,081 multimodal trajectories across 105 tasks and 26 contact behaviors, capturing diverse within-task strategies, shared contact behaviors under different task constraints, and outcomes spanning success, recovery, partial success, and failure.",
-      "source": "arXiv",
-      "type": "paper",
-      "tags": [
-        "Vision"
-      ]
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.13518v1",
-      "title": "OverDrive: Fast and Fresh Serving of Vision-Language Driving Programs on Camera Streams",
-      "url": "https://arxiv.org/abs/2612.13518v1",
-      "publishedAt": "2026-12-08T17:07:31Z",
-      "summary": "Vision-language models are becoming the reasoning core of autonomous driving, e.g., in trajectory planning programs. However, serving these VLM programs efficiently on a vehicle in real time is challenging. Unlike a traditional batch-oriented model serving scenario, a driving program handles a continuous stream of camera frames, each potentially affecting the vehicle's immediate actions.",
-      "source": "arXiv",
-      "type": "paper",
-      "tags": [
-        "Autonomous Driving",
-        "Vision",
-        "Planning"
-      ]
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.13513v1",
-      "title": "Adaptive Behavioral Foundation Models: Continual Training from Reward-Free Experience",
-      "url": "https://arxiv.org/abs/2612.13513v1",
-      "publishedAt": "2026-12-08T17:04:37Z",
-      "summary": "Behavioral foundation models (BFMs) learn general-purpose policies and successor features from reward-free offline data, enabling agents to retrieve a policy for a given reward function without additional learning or planning. However, this policy can fail when test-time dynamics differ from those seen during pretraining.",
-      "source": "arXiv",
-      "type": "paper",
-      "tags": [
-        "Planning"
-      ]
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.13510v1",
-      "title": "Contact-Informed Visuomotor Interface: Learning Force-Vision Fusion in Image Space for Contact-Rich Manipulation",
-      "url": "https://arxiv.org/abs/2612.13510v1",
-      "publishedAt": "2026-12-08T17:02:33Z",
-      "summary": "Visually similar observations can correspond to different contact states and interaction loads in contact-rich manipulation. We present CIVI, a Contact-Informed Visuomotor Interface that learns to encode force and torque information into RGB observations for reuse across visuomotor policies. An action-supervised teacher fuses wrench histories with visual tokens to learn contact-sensitive representations.",
-      "source": "arXiv",
-      "type": "paper",
-      "tags": [
-        "Vision"
-      ]
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.13492v1",
-      "title": "MobileMambaV2: Scaling Multi-Receptive Visual Mamba Networks",
-      "url": "https://arxiv.org/abs/2612.13492v1",
-      "publishedAt": "2026-12-08T16:53:08Z",
-      "summary": "Previous research on lightweight models has primarily focused on CNNs and Transformers, while state-space models have recently attracted attention for their linear computational complexity. However, existing lightweight Mamba-based models often exhibit limited inference throughput despite their low FLOPs. We present MobileMambaV2, a family of visual backbones that scale from lightweight to larger models.",
-      "source": "arXiv",
-      "type": "paper",
-      "tags": []
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.13474v1",
-      "title": "CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation",
-      "url": "https://arxiv.org/abs/2612.13474v1",
-      "publishedAt": "2026-12-08T16:33:14Z",
-      "summary": "Pretrained vision-language-action (VLA) policies often fail to recover once compounding errors push them into out-of-distribution states. DAgger addresses this distribution shift through expert interventions, but online human takeover is hard to scale. Replacing humans with agentic teachers in simulation raises two challenges.",
-      "source": "arXiv",
-      "type": "paper",
-      "tags": [
-        "Robotics",
-        "Vision"
-      ]
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.13438v1",
-      "title": "LeapBot-CE: Learning Cloud-Edge Interfaces for Asynchronous World Action Models",
-      "url": "https://arxiv.org/abs/2612.13438v1",
-      "publishedAt": "2026-12-08T16:09:47Z",
-      "summary": "Remote deployment allows robots to access large embodied foundation models, but inference latency can make cloud representations stale before they are used for action generation. We introduce LeapBot-CE, a training and deployment interface that decouples remote model computation from local action adaptation.",
-      "source": "arXiv",
-      "type": "paper",
-      "tags": [
-        "Embodied AI"
-      ]
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.13435v1",
-      "title": "Operator-Algebraic Equivalence of Hybrid Hamilton--Jacobi--Isaacs Reachability and Pontryagin Attainable Spaces via Connes Spectral Triples",
-      "url": "https://arxiv.org/abs/2612.13435v1",
-      "publishedAt": "2026-12-08T16:08:45Z",
-      "summary": "We prove that for nonlinear hybrid dynamical games---including systems with bang--bang control switches realized as discrete automata---the backward reachable set governed by the Hamilton--Jacobi--Isaacs (HJI) viscosity equation is identically the Pontryagin Maximum Principle (PMP) attainable space.",
-      "source": "arXiv",
-      "type": "paper",
-      "tags": []
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.13415v1",
-      "title": "Division of labour in soft electrostatic muscles",
-      "url": "https://arxiv.org/abs/2612.13415v1",
-      "publishedAt": "2026-12-08T15:56:34Z",
-      "summary": "Soft robots in contact must move, hold position and yield, but these functions often remain coupled within one actuator. For short-stroke artificial muscles, this coupling limits travel under load and ties holding and yielding to the same actuator response. Here we show that soft muscles can separate these functions when the element carrying the load between strokes is a separately commanded clutch.",
-      "source": "arXiv",
-      "type": "paper",
-      "tags": [
-        "Vision"
-      ]
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.13404v1",
-      "title": "PrototypeBench: Real-World Robot Evaluation with Reproducible Scenes, Automated Scene Switching, and Process Understanding",
-      "url": "https://arxiv.org/abs/2612.13404v1",
-      "publishedAt": "2026-12-08T15:52:05Z",
-      "summary": "Reliable real-world benchmarking of vision-language-action (VLA) policies requires not only standardized task scenes, but also reproducible physical transitions and validated process assessment.",
-      "source": "arXiv",
-      "type": "paper",
-      "tags": [
-        "Robotics",
-        "Vision"
-      ]
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.13398v1",
-      "title": "Lifelong Geometric Optimization of Roadmap Networks Accounting for Multi-Robot Motion Interference and Varying OD Demand",
-      "url": "https://arxiv.org/abs/2612.13398v1",
-      "publishedAt": "2026-12-08T15:48:46Z",
-      "summary": "Multi-robot systems are widely deployed across real-world automation applications, where efficient fleet coordination relies on predefined graph-structured roadmap networks. However, existing roadmap design methods largely depend on expert heuristics or graph-theoretic connectivity, with limited consideration of inter-robot motion interactions that induce congestion and constrain planning performance.",
-      "source": "arXiv",
-      "type": "paper",
-      "tags": [
-        "Robotics",
-        "Planning"
-      ]
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.13380v1",
-      "title": "Beyond the Executed Prefix: Risk-Aware Full-Chunk Optimization for Robotic Manipulation",
-      "url": "https://arxiv.org/abs/2612.13380v1",
-      "publishedAt": "2026-12-08T15:38:57Z",
-      "summary": "For robots manipulating near obstacles, a correction that satisfies safety constraints may obstruct later task motion. Many learned policies output action chunks, but only a short prefix is executed before the next query replaces the suffix. We present Chunk-wide Risk-aware Intervention via Suffix Preview (CRISP), which uses the suffix to guide current safety decisions.",
-      "source": "arXiv",
-      "type": "paper",
-      "tags": []
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.13376v1",
-      "title": "A Non-Visual, Ego-Centric Predictive World Model for RoboCup Soccer Games",
-      "url": "https://arxiv.org/abs/2612.13376v1",
-      "publishedAt": "2026-12-08T15:35:40Z",
-      "summary": "Robots in the real world need to make decisions in a chaotic environment, sometimes so quickly that they cannot afford the processing time of a large or remote reasoner. In this work, we present a small predictive world model that works on Cartesian coordinates rather than raw images, which significantly lowers its requirements for running locally on robot hardware.",
-      "source": "arXiv",
-      "type": "paper",
-      "tags": [
-        "Robotics"
-      ]
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.13374v1",
-      "title": "Stable Deformation Flight of Multilinked Aerial Robots Near Ceilings Considering Ceiling Effect and Rotor-to-Rotor Interference",
-      "url": "https://arxiv.org/abs/2612.13374v1",
-      "publishedAt": "2026-12-08T15:33:43Z",
-      "summary": "Near-ceiling flight is promising for tasks such as structural inspection and manipulation. Multilinked aerial robots can deform their bodies through joint motion, enabling flight and manipulation in confined spaces. Exploiting this capability near a ceiling requires maintaining stable flight during deformation.",
-      "source": "arXiv",
-      "type": "paper",
-      "tags": []
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.13359v1",
-      "title": "WholeDex: Hand Pose as an Interface for Whole-Body Dexterous Interaction Generation from Human Videos",
-      "url": "https://arxiv.org/abs/2612.13359v1",
-      "publishedAt": "2026-12-08T15:24:06Z",
-      "summary": "Monocular human videos capture diverse whole-body dexterous manipulation behaviors, yet recovering finger articulation and hand-object geometry remains challenging due to occlusion and depth ambiguity, while embodiment differences further complicate interaction retargeting.",
-      "source": "arXiv",
-      "type": "paper",
-      "tags": []
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.13357v1",
-      "title": "Scale2Act: Exploring Efficient Embodied Pretraining Recipe with Egocentric and Robot Experience",
-      "url": "https://arxiv.org/abs/2612.13357v1",
-      "publishedAt": "2026-12-08T15:21:19Z",
-      "summary": "Egocentric human data offers a scalable source of manipulation experience for robot learning, yet how to integrate human experience with robot demonstrations for scalable embodied pretraining remains insufficiently explored.",
-      "source": "arXiv",
-      "type": "paper",
-      "tags": [
-        "Robotics",
-        "Embodied AI"
-      ]
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.13298v1",
-      "title": "What Do Continual World Action Models Actually Forget?",
-      "url": "https://arxiv.org/abs/2612.13298v1",
-      "publishedAt": "2026-12-08T14:42:34Z",
-      "summary": "World Action Models (WAMs) jointly predict robot actions and imagined futures, enabling generative replay without storing demonstrations. Yet their ability to execute earlier tasks collapses during continual learning. Does this reflect erased knowledge, or impaired access to knowledge that remains?",
-      "source": "arXiv",
-      "type": "paper",
-      "tags": [
-        "Robotics"
-      ]
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.13296v1",
-      "title": "Knowing Where It Matters: Branching Off Demonstrations for On-Policy and Corrective Preferences in VLA Post-Training",
-      "url": "https://arxiv.org/abs/2612.13296v1",
-      "publishedAt": "2026-12-08T14:41:49Z",
-      "summary": "Vision-Language-Action (VLA) policies trained by imitation learning often exhibit brittle behavior at deployment. Failures during task execution can originate from subtle deviations in seemingly reasonable earlier actions, driving the policy beyond the coverage of its training demonstrations and into unfamiliar states.",
-      "source": "arXiv",
-      "type": "paper",
-      "tags": [
-        "Vision"
-      ]
     },
     {
       "id": "https://www.therobotreport.com/?p=590428",
@@ -411,38 +468,6 @@
       ]
     },
     {
-      "id": "http://arxiv.org/abs/2612.10445v2",
-      "title": "Anydev-Auto: A Self-Improving System for AI Inference, from Human-in-the-Loop to Fully Automatic",
-      "url": "https://arxiv.org/abs/2612.10445v2",
-      "publishedAt": "2026-12-07T06:45:57Z",
-      "summary": "Recursive self-improvement (RSI) for AI infrastructure asks whether AI agents can improve the software that AI models run on. We present Anydev-Auto, a self-improving system for Physical AI inference infrastructure built from a coding worker agent, a Verified Harness and an RSI loop. Within each optimization run, the worker searches and measures runtime changes on the open-source FlashRT engine.",
-      "source": "arXiv",
-      "type": "paper",
-      "tags": []
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.09141v2",
-      "title": "Explicit Contact Fields: Cross-Sensor Tactile Representation without a Shared Latent Space",
-      "url": "https://arxiv.org/abs/2612.09141v2",
-      "publishedAt": "2026-12-05T19:49:23Z",
-      "summary": "Tactile sensors differ in transduction mechanism and output format, leaving perception models trained on one sensor unusable on another. Existing methods either learn a shared latent space or translate signals between sensors, and they often require paired presses or large-scale pretraining. Heterogeneous sensors, however, already share a physically defined quantity: contact geometry.",
-      "source": "arXiv",
-      "type": "paper",
-      "tags": [
-        "Vision"
-      ]
-    },
-    {
-      "id": "http://arxiv.org/abs/2612.09072v2",
-      "title": "From Foresight to Insight: Grounding Robotic Manipulation in Physical Dynamics",
-      "url": "https://arxiv.org/abs/2612.09072v2",
-      "publishedAt": "2026-12-05T17:48:11Z",
-      "summary": "World Action Models (WAMs) learn to act by predicting how scenes evolve, yet what this prediction contributes to action learning remains unclear. Our diagnosis shows that removing future modeling barely affects in-domain performance but substantially degrades out-of-domain generalization.",
-      "source": "arXiv",
-      "type": "paper",
-      "tags": []
-    },
-    {
       "id": "https://www.therobotreport.com/?p=590421",
       "title": "How to choose the right perception for mobile robots",
       "url": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
@@ -456,16 +481,15 @@
       ]
     },
     {
-      "id": "http://arxiv.org/abs/2612.08790v2",
-      "title": "PhotoKoopman-ODE: Photometrically Calibrated Dual-Scale 3D Gaussian World Models for Causal Future Forecasting",
-      "url": "https://arxiv.org/abs/2612.08790v2",
-      "publishedAt": "2026-12-05T11:17:01Z",
-      "summary": "Predicting how a dynamic 3D scene moves and appears from novel viewpoints in the future using only historical video frames is a central problem for robotic planning, physical simulation, and embodied world models. Most dynamic 3D Gaussian Splatting (3DGS) methods focus on temporal interpolation.",
+      "id": "http://arxiv.org/abs/2612.08581v2",
+      "title": "EdgeWAM: An Efficient One-Step World Action Model for Low-Cost Edge Device Manipulation",
+      "url": "https://arxiv.org/abs/2612.08581v2",
+      "publishedAt": "2026-12-05T05:13:52Z",
+      "summary": "World Action Models (WAMs) built on pretrained video generation models inherit strong physical priors, and usually outperform Vision-Language-Action (VLA) models on hard bimanual manipulation tasks.",
       "source": "arXiv",
       "type": "paper",
       "tags": [
-        "Embodied AI",
-        "Planning"
+        "Vision"
       ]
     },
     {
@@ -516,6 +540,30 @@
       "tags": [
         "Robotics",
         "Vision"
+      ]
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.05279v2",
+      "title": "FlowForce: Hand Contact Force Estimation from Surface Electromyography via Conditional Flow Matching",
+      "url": "https://arxiv.org/abs/2612.05279v2",
+      "publishedAt": "2026-12-03T09:00:37Z",
+      "summary": "Hand contact force is fundamental to grasping and manipulation, and its estimation supports prosthetic control, immersive interaction, and robot learning. Forearm surface electromyography (sEMG) offers a non-invasive alternative to instrumented gloves and force plates. However, surface electrodes record mixed motor-unit activity and only partially observe the physiological state that generates force.",
+      "source": "arXiv",
+      "type": "paper",
+      "tags": [
+        "Robotics"
+      ]
+    },
+    {
+      "id": "http://arxiv.org/abs/2612.04832v2",
+      "title": "Flow Once, Act Many: Towards Zero-Step Flow Policies for Robot Manipulation",
+      "url": "https://arxiv.org/abs/2612.04832v2",
+      "publishedAt": "2026-12-03T02:11:39Z",
+      "summary": "Generative policies have become a leading approach to robot manipulation, but larger models increase inference costs on compute-limited platforms. One-step flow policies reduce sampling cost but still repeat visual encoding and flow prediction at every policy query. In this paper, we ask whether the flow vector must be recomputed for every action chunk.",
+      "source": "arXiv",
+      "type": "paper",
+      "tags": [
+        "Robotics"
       ]
     },
     {
@@ -599,6 +647,20 @@
       "tags": []
     },
     {
+      "id": "http://arxiv.org/abs/2611.40769v2",
+      "title": "RoboVerify: A Self-Verification Framework for Agentic Robotics",
+      "url": "https://arxiv.org/abs/2611.40769v2",
+      "publishedAt": "2026-11-30T09:30:58Z",
+      "summary": "Large language model (LLM) agents are a promising way to control robots, but frontier agents are costly. A hierarchical design eases this: a vision-language-action (VLA) policy (System 1) executes most manipulation steps, and a tool-using agent (System 2) takes over only when it fails.",
+      "source": "arXiv",
+      "type": "paper",
+      "tags": [
+        "Robotics",
+        "LLM",
+        "Vision"
+      ]
+    },
+    {
       "id": "https://blogs.nvidia.com/?p=100141",
       "title": "Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season",
       "url": "https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026/",
@@ -656,18 +718,6 @@
       ]
     },
     {
-      "id": "http://arxiv.org/abs/2610.37307v2",
-      "title": "EdgePace: Deadline- and Freshness-Aware LLM Scheduling on Unified-Memory Platforms",
-      "url": "https://arxiv.org/abs/2610.37307v2",
-      "publishedAt": "2026-10-27T14:26:16Z",
-      "summary": "Edge devices increasingly co-run large language models (LLMs) with continuous sensor-processing tasks in a two-rate feedback loop: foreground tasks must process observations by tight deadlines, and LLM outputs must arrive while those observations remain fresh. Because CPUs and accelerators share unified-memory bandwidth, concurrent LLM inference can delay foreground tasks past their deadlines even with spare compute.",
-      "source": "arXiv",
-      "type": "paper",
-      "tags": [
-        "LLM"
-      ]
-    },
-    {
       "id": "https://techcrunch.com/?post_type=tc_video&#038;p=3176211",
       "title": "An Nvidia insider-turned-VC on why robotics hasn’t hit its ChatGPT moment, yet",
       "url": "https://techcrunch.com/video/a-nvidia-insider-turned-vc-on-why-robotics-hasnt-hit-its-chatgpt-moment-yet/",
@@ -677,19 +727,6 @@
       "type": "news",
       "tags": [
         "Robotics"
-      ]
-    },
-    {
-      "id": "http://arxiv.org/abs/2610.05273v2",
-      "title": "When and What to Prune? Stage-Aware Visual Token Pruning for Efficient VLA",
-      "url": "https://arxiv.org/abs/2610.05273v2",
-      "publishedAt": "2026-10-04T14:47:27Z",
-      "summary": "Visual token pruning is an effective way to accelerate vision-language models and is especially useful for vision-language-action (VLA) inference, where many visual tokens must be processed before predicting robot actions.",
-      "source": "arXiv",
-      "type": "paper",
-      "tags": [
-        "Robotics",
-        "Vision"
       ]
     },
     {
@@ -900,18 +937,6 @@
       "tags": []
     },
     {
-      "id": "http://arxiv.org/abs/2603.19654v2",
-      "title": "AnoKato: A Real-Capture Dataset for Geometric Perception Beyond the Upright Camera",
-      "url": "https://arxiv.org/abs/2603.19654v2",
-      "publishedAt": "2026-03-20T05:37:43Z",
-      "summary": "Geometric perception on phones, headsets, and robots must remain reliable when the camera turns sideways, points downward, or is inverted, and visual estimates are needed when inertial sensing is unavailable, drifting, or uninitialized. Yet evaluation still relies on upright views, panorama crops, or synthetic image rotation, none of which capture how scenes and capture conditions change under physical camera motion.",
-      "source": "arXiv",
-      "type": "paper",
-      "tags": [
-        "Vision"
-      ]
-    },
-    {
       "id": "https://techcrunch.com/?p=3103116",
       "title": "Gecko Robotics lands the largest US Navy robotics deal yet",
       "url": "https://techcrunch.com/2026/03/17/gecko-robotics-lands-the-largest-u-s-navy-robotics-deal-yet/",
@@ -922,16 +947,6 @@
       "tags": [
         "Robotics"
       ]
-    },
-    {
-      "id": "http://arxiv.org/abs/2603.15471v3",
-      "title": "On the Derivation of Tightly-Coupled LiDAR-Inertial Odometry with VoxelMap",
-      "url": "https://arxiv.org/abs/2603.15471v3",
-      "publishedAt": "2026-03-16T16:06:19Z",
-      "summary": "This note presents a concise mathematical formulation of tightly-coupled LiDAR-Inertial Odometry within an iterated error-state Kalman filter framework using a VoxelMap representation. Rather than proposing a new algorithm, it provides a clear and self-contained derivation that unifies the geometric modeling and probabilistic state estimation through consistent notation and explicit formulations.",
-      "source": "arXiv",
-      "type": "paper",
-      "tags": []
     },
     {
       "id": "https://techcrunch.com/?p=3100226",
